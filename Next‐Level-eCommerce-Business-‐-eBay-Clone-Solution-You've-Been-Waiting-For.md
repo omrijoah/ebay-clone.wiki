@@ -2,6 +2,8 @@ In the ever-evolving landscape of eCommerce, businesses are constantly seeking i
 
 An eBay clone is a pre-built eCommerce platform that replicates the core functionalities of eBay, enabling you to launch your own online marketplace in a fraction of the time and minimizes the cost needed for developing a custom solution from the ground up. 
 
+![ebay clone](https://github.com/omrijoah/ebay-clone/assets/138430554/4c89a444-6917-431a-bde0-3591d811a6ca)
+
 [Sangvish](https://sangvish.com/ebay-clone/) provides the best online auction script, which let you build your auction platform seamlessly. By using an eBay clone software, you can tap into the power of a proven eCommerce auction platform while enjoying the benefits of customization and flexibility. These solutions are designed to be adaptable to your specific business needs and can be integrated with a variety of third-party tools and extensions.
 
 ## Must have features of eBay clone 
@@ -59,5 +61,3 @@ Visit - https://sangvish.com/ebay-clone/
 Whatsapp +91-8300505021
 
 Mail: [info@sangvish.com](mailto:info@sangvish.com)
-
-![ebay clone](https://github.com/omrijoah/ebay-clone/assets/138430554/4c89a444-6917-431a-bde0-3591d811a6ca)
